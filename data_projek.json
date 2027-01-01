@@ -1,0 +1,11 @@
+{
+    "topik_no": 19,
+    "judul": "AR Simulasi Parkir & Dimensi Mobil",
+    "pembuat": "Faila Syifa - 42240181",
+    "panjang_mobil": 4.5,
+    "lebar_mobil": 1.8,
+    "tinggi_mobil": 1.5,
+    "panjang_garasi": 5.5,
+    "lebar_garasi": 3.0,
+    "jarak_aman": 0.3
+}
